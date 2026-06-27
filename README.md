@@ -1,1 +1,1 @@
-# satyam-navdiya-spec
+satyam-navdiya-spec
